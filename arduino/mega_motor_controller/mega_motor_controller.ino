@@ -3,11 +3,6 @@
  * Board: Arduino Mega 2560
  * Motor Driver: DRI0042 x3
  *
- * Current pin assignment:
- * Steering S: PWM D2, IN1 D22, IN2 D23
- * Right R:    PWM D3, IN1 D24, IN2 D25
- * Left L:     PWM D4, IN1 D26, IN2 D27
- *
  * Commands:
  *   M <left_pwm> <right_pwm>
  *     example: M 100 100
@@ -22,17 +17,17 @@
  *   STOP
  */
 
-const int S_PWM = 2;
-const int S_IN1 = 22;
-const int S_IN2 = 23;
+const int L_PWM = 2;
+const int L_IN1 = 22;
+const int L_IN2 = 23;
 
-const int R_PWM = 3;
-const int R_IN1 = 24;
-const int R_IN2 = 25;
+const int S_PWM = 3;
+const int S_IN1 = 24;
+const int S_IN2 = 25;
 
-const int L_PWM = 4;
-const int L_IN1 = 26;
-const int L_IN2 = 27;
+const int R_PWM = 4;
+const int R_IN1 = 26;
+const int R_IN2 = 27;
 
 // Safety limits
 const int MAX_DRIVE_PWM = 180;

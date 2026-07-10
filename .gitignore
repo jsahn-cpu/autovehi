@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.log
+data/raw/*
+data/processed/*
+data/logs/*
+data/models/*
+!data/**/.gitkeep

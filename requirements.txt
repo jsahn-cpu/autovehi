@@ -1,5 +1,5 @@
-opencv-python
-numpy
-pyserial
-rplidar-roboticia
-pygame
+    opencv-python
+    numpy
+    pyserial
+    rplidar-roboticia
+    pygame
